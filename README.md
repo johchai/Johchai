@@ -17,11 +17,11 @@ In my current role, I work within a MEAN-stack codebase, fixing UI and functiona
 <!--START_SECTION:waka-->
 
 ```txt
-Other         8 hrs 14 mins         █████████████████░░░░░░░░   68.19 %
-CSS           2 hrs 33 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.14 %
-TypeScript    43 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.98 %
-JavaScript    17 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.47 %
-HTML          5 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.76 %
+Other         8 hrs 14 mins         ██████████████████░░░░░░░   72.22 %
+CSS           1 hr 55 mins          ████▒░░░░░░░░░░░░░░░░░░░░   16.94 %
+TypeScript    40 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.89 %
+JavaScript    17 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.61 %
+HTML          5 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.80 %
 ```
 
 <!--END_SECTION:waka-->
